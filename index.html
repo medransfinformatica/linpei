@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinPei - Orientación Profesional</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/lucide-static@0.400.0/font/Lucide.css"
+  />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    * { font-family: 'Inter', sans-serif; }
+    .icon { display: inline-block; width: 1.25rem; height: 1.25rem; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="border-b bg-white">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
+      <div class="flex items-center gap-2 font-semibold text-xl">
+        <svg class="w-6 h-6 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        LinPei
+      </div>
+      <nav class="flex items-center gap-4">
+        <a href="/login" class="text-sm font-medium text-gray-600 hover:text-gray-900">Iniciar sesión</a>
+        <a href="/registro" class="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-700">Registrarse</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══ HERO ═══ -->
+  <main>
+    <section class="mx-auto max-w-3xl px-4 py-24 text-center">
+      <svg class="mx-auto h-12 w-12 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+      <h1 class="mt-6 text-4xl font-bold tracking-tight sm:text-5xl">Descubre tu camino profesional</h1>
+      <p class="mt-4 text-lg text-gray-600">Un programa de orientación profesional a tu propio ritmo. Aprende, reflexiona y construye tu plan de acción.</p>
+      <div class="mt-8 flex justify-center gap-4">
+        <a href="#" class="inline-flex items-center gap-2 rounded-lg bg-emerald-600 px-6 py-3 font-medium text-white hover:bg-emerald-700 shadow-sm">
+          Comenzar ahora
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="#" class="inline-flex items-center gap-2 rounded-lg border px-6 py-3 font-medium text-gray-700 hover:bg-gray-50">Ya tengo cuenta</a>
+      </div>
+    </section>
+
+    <!-- ═══ CARACTERÍSTICAS ═══ -->
+    <section class="border-t bg-white py-16">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="text-center text-2xl font-bold">Tu plataforma de orientación</h2>
+        <div class="mt-10 grid gap-6 sm:grid-cols-3">
+          <div class="rounded-xl border p-6 text-center shadow-sm">
+            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 class="mt-4 font-semibold">Módulos Interactivos</h3>
+            <p class="mt-2 text-sm text-gray-500">Contenido estructurado en módulos con video, lecturas y recursos descargables.</p>
+          </div>
+          <div class="rounded-xl border p-6 text-center shadow-sm">
+            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="mt-4 font-semibold">A tu propio ritmo</h3>
+            <p class="mt-2 text-sm text-gray-500">Avanzá según tu disponibilidad. Marcá lecciones como completadas y seguí tu progreso.</p>
+          </div>
+          <div class="rounded-xl border p-6 text-center shadow-sm">
+            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3 class="mt-4 font-semibold">Tests de Diagnóstico</h3>
+            <p class="mt-2 text-sm text-gray-500">Cuestionarios de opción múltiple y preguntas abiertas para reflexionar sobre tu perfil.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ AVISO ═══ -->
+    <section class="border-t bg-amber-50 py-10">
+      <div class="mx-auto max-w-2xl px-4 text-center">
+        <div class="inline-flex items-center gap-2 rounded-full bg-amber-100 px-4 py-1.5 text-sm font-medium text-amber-800">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          🚧 Modo estático
+        </div>
+        <p class="mt-4 text-sm text-amber-700">
+          Esta es una vista previa estática. Para ver la plataforma completa con navegación, autenticación y contenido dinámico, necesitás instalar <strong>Node.js</strong> y ejecutar <code class="rounded bg-amber-200/50 px-1.5 py-0.5 font-mono text-xs">npm run dev</code>.
+        </p>
+        <div class="mt-4 flex justify-center gap-3">
+          <a href="https://nodejs.org" target="_blank" class="rounded-lg border bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 shadow-sm">Descargar Node.js</a>
+          <a href="README.md" class="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-700 shadow-sm">Ver instrucciones</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="border-t bg-white py-6 text-center text-sm text-gray-400">
+    &copy; 2026 LinPei &mdash; Plataforma de Orientación Profesional
+  </footer>
+
+</body>
+</html>
